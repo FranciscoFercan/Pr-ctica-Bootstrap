@@ -38,8 +38,8 @@
             <h4 class="mb-3">Factura</h4>
             <form class="needs-validation" novalidate="">
                 <div class="row g-3">
-                    <div class="col-sm-6"> <label for="firstName" class="form-label">Nombre</label> <input
-                            type="text" class="form-control" id="firstName" placeholder="" value="" required="">
+                    <div class="col-sm-6"> <label for="firstName" class="form-label">Nombre</label> <input type="text"
+                            class="form-control" id="firstName" placeholder="" value="" required="">
                         <div class="invalid-feedback">
                             Nombre requerido
                         </div>
@@ -52,7 +52,8 @@
                     </div>
                     <div class="col-12"> <label for="username" class="form-label">Nombre de usuario</label>
                         <div class="input-group has-validation"> <span class="input-group-text">@</span> <input
-                                type="text" class="form-control" id="username" placeholder="Username" required="">
+                                type="text" class="form-control" id="username" placeholder="Nombre de usuario"
+                                required="">
                             <div class="invalid-feedback">
                                 Nombre de usuario requerido
                             </div>
@@ -60,20 +61,20 @@
                     </div>
                     <div class="col-12"> <label for="email" class="form-label">Email <span
                                 class="text-body-secondary">(Optional)</span></label> <input type="email"
-                            class="form-control" id="email" placeholder="you@example.com">
+                            class="form-control" id="email" placeholder="nadie@gmail.com">
                         <div class="invalid-feedback">
                             Email requerido
                         </div>
                     </div>
-                    <div class="col-12"> <label for="address" class="form-label">Dirección postal</label> <input type="text"
-                            class="form-control" id="address" placeholder="1234 Main St" required="">
+                    <div class="col-12"> <label for="address" class="form-label">Dirección postal</label> <input
+                            type="text" class="form-control" id="address" placeholder="Calle 123" required="">
                         <div class="invalid-feedback">
                             Dirección requerida
                         </div>
                     </div>
                     <div class="col-12"> <label for="address2" class="form-label">Dirección postal 2<span
                                 class="text-body-secondary">(Opcional)</span></label> <input type="text"
-                            class="form-control" id="address2" placeholder="Apartment or suite"> </div>
+                            class="form-control" id="address2" placeholder="Calle 456"> </div>
                     <div class="col-md-5"> <label for="country" class="form-label">País</label> <select
                             class="form-select" id="country" required="">
                             <option value="">Elige una opción</option>
@@ -101,9 +102,11 @@
                 </div>
                 <hr class="my-4">
                 <div class="form-check"> <input type="checkbox" class="form-check-input" id="same-address"> <label
-                        class="form-check-label" for="same-address">La dirección de envío en la misma que la dirección de pago</label> </div>
+                        class="form-check-label" for="same-address">La dirección de envío en la misma que la dirección
+                        de pago</label> </div>
                 <div class="form-check"> <input type="checkbox" class="form-check-input" id="save-info"> <label
-                        class="form-check-label" for="save-info">Guardar la información para la próxima vez</label> </div>
+                        class="form-check-label" for="save-info">Guardar la información para la próxima vez</label>
+                </div>
                 <hr class="my-4">
                 <h4 class="mb-3">Pago</h4>
                 <div class="my-3">
@@ -111,15 +114,16 @@
                             class="form-check-input" checked="" required=""> <label class="form-check-label"
                             for="credit">Tarjeta de crédito</label> </div>
                     <div class="form-check"> <input id="debit" name="paymentMethod" type="radio"
-                            class="form-check-input" required=""> <label class="form-check-label" for="debit">Tarjeta de débito</label> </div>
+                            class="form-check-input" required=""> <label class="form-check-label" for="debit">Tarjeta de
+                            débito</label> </div>
                     <div class="form-check"> <input id="paypal" name="paymentMethod" type="radio"
                             class="form-check-input" required=""> <label class="form-check-label"
                             for="paypal">PayPal</label> </div>
                 </div>
                 <div class="row gy-3">
-                    <div class="col-md-6"> <label for="cc-name" class="form-label">Nombre que figura en la tarjeta</label> <input
-                            type="text" class="form-control" id="cc-name" placeholder="" required=""> <small
-                            class="text-body-secondary">Nombre completo de la tarjeta</small>
+                    <div class="col-md-6"> <label for="cc-name" class="form-label">Nombre que figura en la
+                            tarjeta</label> <input type="text" class="form-control" id="cc-name" placeholder=""
+                            required=""> <small class="text-body-secondary">Nombre completo de la tarjeta</small>
                         <div class="invalid-feedback">
                             Nombre requerido
                         </div>
@@ -130,14 +134,14 @@
                             Número de tarjeta requerido
                         </div>
                     </div>
-                    <div class="col-md-3"> <label for="cc-expiration" class="form-label">Fecha de expiración</label> <input
-                            type="text" class="form-control" id="cc-expiration" placeholder="" required="">
+                    <div class="col-md-3"> <label for="cc-expiration" class="form-label">Fecha de expiración</label>
+                        <input type="text" class="form-control" id="cc-expiration" placeholder="" required="">
                         <div class="invalid-feedback">
                             Fecha de expiración requerida
                         </div>
                     </div>
-                    <div class="col-md-3"> <label for="cc-cvv" class="form-label">Código de seguridad</label> <input type="text"
-                            class="form-control" id="cc-cvv" placeholder="" required="">
+                    <div class="col-md-3"> <label for="cc-cvv" class="form-label">Código de seguridad</label> <input
+                            type="text" class="form-control" id="cc-cvv" placeholder="" required="">
                         <div class="invalid-feedback">
                             Código de seguridad requerido
                         </div>
@@ -148,46 +152,48 @@
         </div>
 
         <div class="col-md-5 col-lg-4 order-md-last">
-            <h4 class="d-flex justify-content-between align-items-center mb-3"> <span class="text-primary">Your
-                    cart</span>
+            <h4 class="d-flex justify-content-between align-items-center mb-3"> <span class="text-primary">Tu
+                    carrito</span>
                 <span class="badge bg-primary rounded-pill">3</span>
             </h4>
             <ul class="list-group mb-3">
                 <li class="list-group-item d-flex justify-content-between lh-sm">
                     <div>
-                        <h6 class="my-0">Product name</h6> <small class="text-body-secondary">Brief description</small>
-                    </div> <span class="text-body-secondary">$12</span>
+                        <h6 class="my-0">El Quijote</h6> <small class="text-body-secondary">El segundo libro más
+                            traducido</small>
+                    </div> <span class="text-body-secondary">2000€</span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between lh-sm">
                     <div>
-                        <h6 class="my-0">Second product</h6> <small class="text-body-secondary">Brief
-                            description</small>
-                    </div> <span class="text-body-secondary">$8</span>
+                        <h6 class="my-0">Harry Potter y la cámara de fotos</h6> <small class="text-body-secondary">Un
+                            niño huérfano</small>
+                    </div> <span class="text-body-secondary">10€</span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between lh-sm">
                     <div>
-                        <h6 class="my-0">Third item</h6> <small class="text-body-secondary">Brief description</small>
-                    </div> <span class="text-body-secondary">$5</span>
+                        <h6 class="my-0">Mortadelo y Filemón</h6> <small class="text-body-secondary">Mola
+                            mogollón</small>
+                    </div> <span class="text-body-secondary">100€</span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between bg-body-tertiary">
                     <div class="text-success">
-                        <h6 class="my-0">Promo code</h6> <small>EXAMPLECODE</small>
-                    </div> <span class="text-success">-$5</span>
+                        <h6 class="my-0">Código de descuento</h6> <small>APRUEBAME</small>
+                    </div> <span class="text-success">-$100</span>
                 </li>
-                <li class="list-group-item d-flex justify-content-between"> <span>Total (USD)</span>
-                    <strong>$20</strong>
+                <li class="list-group-item d-flex justify-content-between"> <span>Total (EUR)</span>
+                    <strong>2010€</strong>
                 </li>
             </ul>
             <form class="card p-2">
-                <div class="input-group"> <input type="text" class="form-control" placeholder="Promo code"> <button
-                        type="submit" class="btn btn-secondary">Redeem</button> </div>
+                <div class="input-group"> <input type="text" class="form-control" placeholder="EJEMPLO"> <button
+                        type="submit" class="btn btn-secondary">Reclamar</button> </div>
             </form>
         </div>
     </div>
 
     <div class="row g-5 mt-2">
         <div class="container px-4 py-5" id="featured-3">
-            <h2 class="pb-2 border-bottom">Columns with icons</h2>
+            <h2 class="pb-2 border-bottom">Libros más vendidos</h2>
             <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
                 <div class="feature col">
                     <div
@@ -196,13 +202,12 @@
                             <use href="icon1.svg"></use>
                         </svg>
                     </div>
-                    <h3 class="fs-2 text-body-emphasis">Featured title</h3>
-                    <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another
-                        sentence and probably just keep going until we run out of words.</p> <a href="#"
+                    <h3 class="fs-2 text-body-emphasis">Libro 1</h3>
+                    <p>Me encanta este libro.</p> <a href="../angel/inicio.html"
                         class="icon-link">
-                        Call to action
-                        <svg class="bi" aria-hidden="true">
-                            <use xlink:href="#chevron-right"></use>
+                        Ver en la página
+                        <svg class="bi" aria-hidden="true" width="1em" height="1em">
+                            <use href="icon4.svg"></use>
                         </svg> </a>
                 </div>
                 <div class="feature col">
@@ -212,13 +217,12 @@
                             <use href="icon2.svg"></use>
                         </svg>
                     </div>
-                    <h3 class="fs-2 text-body-emphasis">Featured title</h3>
-                    <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another
-                        sentence and probably just keep going until we run out of words.</p> <a href="#"
+                    <h3 class="fs-2 text-body-emphasis">Libro 2</h3>
+                    <p>Me encanta este libro.</p> <a href="../angel/inicio.html"
                         class="icon-link">
-                        Call to action
-                        <svg class="bi" aria-hidden="true">
-                            <use xlink:href="#chevron-right"></use>
+                        Ver en la página
+                        <svg class="bi" aria-hidden="true" width="1em" height="1em">
+                            <use href="icon4.svg"></use>
                         </svg> </a>
                 </div>
                 <div class="feature col">
@@ -228,13 +232,12 @@
                             <use href="icon3.svg"></use>
                         </svg>
                     </div>
-                    <h3 class="fs-2 text-body-emphasis">Featured title</h3>
-                    <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another
-                        sentence and probably just keep going until we run out of words.</p> <a href="#"
+                    <h3 class="fs-2 text-body-emphasis">Libro 3</h3>
+                    <p>Me encanta este libro.</p> <a href="../angel/inicio.html"
                         class="icon-link">
-                        Call to action
-                        <svg class="bi" aria-hidden="true">
-                            <use xlink:href="#chevron-right"></use>
+                        Ver en la página
+                        <svg class="bi" aria-hidden="true" width="1em" height="1em">
+                            <use href="icon4.svg"></use>
                         </svg> </a>
                 </div>
             </div>
